@@ -11,6 +11,14 @@ Here is the latest version of the installation script.
 
 Launch PuTTY to connect to an SSH session over the network as root or your user and type su - to connect root.
 
+# 13 december 2026
+
+new distribution FreeBSD 15.2
+
+new script for post install workstation 
+
+install-workstation-v1.6.sh
+
 
 
 # 28 october 2026
