@@ -19,6 +19,11 @@ new script for post install workstation
 
 install-workstation-v1.6.sh
 
+fetch https://raw.githubusercontent.com/msartor99/FreeBSD15/refs/heads/main/install-workstation-v1.6.sh
+
+chmod +x install-workstation-v1.6.sh
+
+./install-workstation-v1.6.sh
 
 
 # 28 october 2026
